@@ -9,7 +9,7 @@ description = "Kit documental para agentes: bootstrap, historial append-only, he
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-dependencies = ["portalocker==4.4.2"]
+dependencies = ["portalocker==4.5.0"]
 
 [project.optional-dependencies]
 dev = [
